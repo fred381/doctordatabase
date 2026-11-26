@@ -174,7 +174,7 @@ const ADVISERS = [
   },
   {
     name: 'Nithya Nahappan',
-    organisation: 'Maison Medica',
+    organisation: 'Maison Medica and Prime Health',
     category: 'gps-general-practice',
     specialty: 'GPs & General Practice',
     bio: 'Dr Nithya Nahappan is a highly experienced private GP providing personalised, concierge-level care for international families, professionals and students across London and Surrey. She is known for her strong patient advocacy, offering unhurried, continuity-driven care through premium clinics and bespoke home visits. Her holistic, thoughtful approach focuses on clarity, discretion and care tailored to each individual.',
@@ -387,6 +387,14 @@ const ADVISERS = [
     specialty: 'Geriatric Medicine',
     bio: 'Dr Shane Roche has been a Consultant Physician with Imperial College Healthcare NHS Trust for 34 years. During this time, he has gained extensive experience across all aspects of general and geriatric medical care. He undertakes unselected acute medical on-call duties for three hospitals and runs general medicine, geriatric medicine, and falls clinics. He also carries out regular home visits, including visits to care, residential, and nursing homes. In addition, he is the Consultant responsible for the Harrow Rapid Response Team',
     extendedBio: 'Dr Roche has a specialist interest in the management of acute general and geriatric medicine, stroke, rehabilitation, Parkinson\'s disease, frailty, movement disorders, falls, and dementia. In recognition of his expertise and contribution to medicine, Dr Roche was featured in Tatler magazine in 2013 as one of the UK\'s Top 250 Consultants.',
+  },
+  {
+    name: 'Elena Mucci',
+    organisation: 'Private Practice',
+    category: 'geriatric-medicine',
+    specialty: 'Geriatric Medicine',
+    bio: 'Dr Elena Mucci is a Consultant Geriatrician with 26 years\' experience in frailty, dementia and falls. She offers consultations in Hastings, UK-wide home visits and medico-legal mental capacity assessments.',
+    extendedBio: 'Dr Elena Mucci is a highly respected Consultant Geriatrician, Honorary Assistant Professor and sought-after national and international speaker, who has featured on ITV\'s Lorraine. With 26 years of clinical experience, Elena specialises in frailty, dementia, falls, complex medical conditions, medication reviews and future care planning. Her compassionate, common-sense approach combines expert clinical judgement with personalised care, always involving patients and their families in decisions. She offers specialist consultations at her Hastings clinic and home visits throughout the UK, bringing expert care directly to patients\' homes. As a medico-legal expert witness, Elena also provides specialist mental capacity assessments for Lasting Powers of Attorney (LPAs), wills and other legal matters, helping families navigate sensitive decisions with confidence.',
   },
   {
     name: 'Prof. June Andrews OBE',
